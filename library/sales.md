@@ -1,0 +1,136 @@
+---
+title: Sales and general receipts receipt templates
+---
+
+# Sales and general receipts
+
+General sales and tax receipts need a seller, a buyer when it matters, a description of what was sold, the date, and the total. These templates include gift receipts, petty cash, and country-specific tax receipts.
+
+Browse this group on Receipt Edit: [Sales and general receipts category page](https://receiptedit.com/templates/sales).
+
+[All categories](./) · [Receipt Edit templates](https://receiptedit.com/templates) · [HTML sitemap](https://receiptedit.com/sitemap)
+
+## Templates and pages
+
+- [1800 Flowers receipt](https://receiptedit.com/templates/sales/1800-flowers-receipt-generator) — 1800 Flowers receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [500 Dollar](https://receiptedit.com/templates/sales/500-dollar) — 500 Dollar template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [7 Eleven](https://receiptedit.com/templates/sales/7-eleven) — 7 Eleven template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Aircraft Sale](https://receiptedit.com/templates/sales/aircraft-sale) — Aircraft Sale template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Album](https://receiptedit.com/templates/sales/album) — Album template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Alibaba receipt](https://receiptedit.com/templates/sales/alibaba-receipt-generator) — Alibaba receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Animal Sale](https://receiptedit.com/templates/sales/animal-sale) — Animal Sale template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Annual Donation](https://receiptedit.com/templates/sales/annual-donation) — Annual Donation template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Arabic receipt](https://receiptedit.com/templates/sales/arabic-receipt-generator) — Arabic receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Art Sale](https://receiptedit.com/templates/sales/art-sale) — Art Sale template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Auction Purchase](https://receiptedit.com/templates/sales/auction-purchase) — Auction Purchase template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Bail Premium](https://receiptedit.com/templates/sales/bail-premium) — Bail Premium template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Beneficiary Receipt and Release Generator](https://receiptedit.com/templates/sales/beneficiary-receipt-and-release-generator) — Beneficiary Receipt and Release Generator template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Bicycle Sale](https://receiptedit.com/templates/sales/bicycle-sale) — Bicycle Sale template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Boat Sale](https://receiptedit.com/templates/sales/boat-sale) — Boat Sale template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Boat Sale Receipt (Australia)](https://receiptedit.com/templates/sales/boat-sale-receipt-australia) — Boat Sale Receipt (Australia) template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Bond Deposit](https://receiptedit.com/templates/sales/bond-deposit) — Bond Deposit template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Business](https://receiptedit.com/templates/sales/business) — Business template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Business Asset Sale](https://receiptedit.com/templates/sales/business-asset-sale) — Business Asset Sale template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Cash Converters receipt](https://receiptedit.com/templates/sales/cash-converters-receipt-generator) — Cash Converters receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Cash Payout receipt](https://receiptedit.com/templates/sales/cash-payout-receipt-generator) — Cash Payout receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Chinese receipt](https://receiptedit.com/templates/sales/chinese-receipt-generator) — Chinese receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Clover receipt](https://receiptedit.com/templates/sales/clover-receipt-generator) — Clover receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Collection receipt](https://receiptedit.com/templates/sales/collection-receipt) — Collection receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Commission Payment](https://receiptedit.com/templates/sales/commission-payment) — Commission Payment template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Consignment](https://receiptedit.com/templates/sales/consignment) — Consignment template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Credit Note](https://receiptedit.com/templates/sales/credit-note) — Credit Note template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Customer receipt](https://receiptedit.com/templates/sales/customer-receipt-generator) — Customer receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Deposit](https://receiptedit.com/templates/sales/deposit) — Deposit template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Deposit Receipt (Canada)](https://receiptedit.com/templates/sales/deposit-receipt-canada) — Deposit Receipt (Canada) template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Document Acknowledgment](https://receiptedit.com/templates/sales/document-acknowledgment) — Document Acknowledgment template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Domestic Helper Salary](https://receiptedit.com/templates/sales/domestic-helper-salary) — Domestic Helper Salary template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Donation](https://receiptedit.com/templates/sales/donation) — Donation template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Donation New Zealand](https://receiptedit.com/templates/sales/donation-new-zealand) — Donation New Zealand template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Driver Salary](https://receiptedit.com/templates/sales/driver-salary) — Driver Salary template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Drop Off receipt](https://receiptedit.com/templates/sales/drop-off-receipt-generator) — Drop Off receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Dual Pricing receipt](https://receiptedit.com/templates/sales/dual-pricing-receipt-generator) — Dual Pricing receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Equipment Handover](https://receiptedit.com/templates/sales/equipment-handover) — Equipment Handover template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Equipment Sale](https://receiptedit.com/templates/sales/equipment-sale) — Equipment Sale template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Estate Distribution](https://receiptedit.com/templates/sales/estate-distribution) — Estate Distribution template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Estimate receipt](https://receiptedit.com/templates/sales/estimate-receipt-generator) — Estimate receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Expense](https://receiptedit.com/templates/sales/expense) — Expense template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Farm Sale](https://receiptedit.com/templates/sales/farm-sale) — Farm Sale template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Firearm Sale receipt](https://receiptedit.com/templates/sales/firearm-sale-receipt-generator) — Firearm Sale receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Florist](https://receiptedit.com/templates/sales/florist) — Florist template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Flybuys](https://receiptedit.com/templates/sales/flybuys) — Flybuys template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [French receipt](https://receiptedit.com/templates/sales/french-receipt-generator) — French receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [General Sales](https://receiptedit.com/templates/sales/general-sales) — General Sales template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [German receipt](https://receiptedit.com/templates/sales/german-receipt-generator) — German receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Gift](https://receiptedit.com/templates/sales/gift) — Gift template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Gift Card Purchase](https://receiptedit.com/templates/sales/gift-card-purchase) — Gift Card Purchase template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Gofundme receipt](https://receiptedit.com/templates/sales/gofundme-receipt-generator) — Gofundme receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Grant Drawdown](https://receiptedit.com/templates/sales/grant-drawdown) — Grant Drawdown template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Groupon receipt](https://receiptedit.com/templates/sales/groupon-receipt-generator) — Groupon receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Guitar](https://receiptedit.com/templates/sales/guitar) — Guitar template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Handwritten](https://receiptedit.com/templates/sales/handwritten) — Handwritten template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Horse Sale](https://receiptedit.com/templates/sales/horse-sale) — Horse Sale template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Hudson News receipt](https://receiptedit.com/templates/sales/hudson-news-receipt-generator) — Hudson News receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Ibotta](https://receiptedit.com/templates/sales/ibotta) — Ibotta template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [In Kind Donation](https://receiptedit.com/templates/sales/in-kind-donation) — In Kind Donation template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Insurance](https://receiptedit.com/templates/sales/insurance) — Insurance template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Itemized](https://receiptedit.com/templates/sales/itemized) — Itemized template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Japanese receipt](https://receiptedit.com/templates/sales/japanese-receipt-generator) — Japanese receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Kickstarter receipt](https://receiptedit.com/templates/sales/kickstarter-receipt-generator) — Kickstarter receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Layaway](https://receiptedit.com/templates/sales/layaway) — Layaway template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Lic](https://receiptedit.com/templates/sales/lic) — Lic template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Livestock receipt](https://receiptedit.com/templates/sales/livestock-receipt-generator) — Livestock receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Manufactured Home Sale](https://receiptedit.com/templates/sales/manufactured-home-sale) — Manufactured Home Sale template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Manufacturing](https://receiptedit.com/templates/sales/manufacturing) — Manufacturing template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Membership Dues](https://receiptedit.com/templates/sales/membership-dues) — Membership Dues template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Merchandise Return receipt](https://receiptedit.com/templates/sales/merchandise-return-receipt-generator) — Merchandise Return receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Merchant receipt](https://receiptedit.com/templates/sales/merchant-receipt-generator) — Merchant receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Missing Receipt Declaration](https://receiptedit.com/templates/sales/missing-receipt-declaration) — Missing Receipt Declaration template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Monster Energy](https://receiptedit.com/templates/sales/monster-energy) — Monster Energy template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Nz GST receipt](https://receiptedit.com/templates/sales/nz-gst-receipt-generator) — Nz GST receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Paid in Full Invoice Generator](https://receiptedit.com/templates/sales/paid-in-full-invoice-generator) — Paid in Full Invoice Generator template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Paid in Full receipt](https://receiptedit.com/templates/sales/paid-in-full-receipt-generator) — Paid in Full receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Partial Payment receipt](https://receiptedit.com/templates/sales/partial-payment-receipt-generator) — Partial Payment receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Pawn Shop](https://receiptedit.com/templates/sales/pawn-shop) — Pawn Shop template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Payment](https://receiptedit.com/templates/sales/payment) — Payment template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Payment Receipt (Australia)](https://receiptedit.com/templates/sales/payment-receipt-australia) — Payment Receipt (Australia) template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Payroll](https://receiptedit.com/templates/sales/payroll) — Payroll template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Petty Cash](https://receiptedit.com/templates/sales/petty-cash) — Petty Cash template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Po receipt](https://receiptedit.com/templates/sales/po-receipt-generator) — Po receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Pos receipt](https://receiptedit.com/templates/sales/pos-receipt-generator) — Pos receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Presto (Canada)](https://receiptedit.com/templates/sales/presto-canada) — Presto (Canada) template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Private Sale](https://receiptedit.com/templates/sales/private-sale) — Private Sale template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Proforma Invoice](https://receiptedit.com/templates/sales/proforma-invoice) — Proforma Invoice template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Proof of Payment receipt](https://receiptedit.com/templates/sales/proof-of-payment-receipt-generator) — Proof of Payment receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Puppy Sale receipt](https://receiptedit.com/templates/sales/puppy-sale-receipt-generator) — Puppy Sale receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Quick Books](https://receiptedit.com/templates/sales/quick-books) — Quick Books template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Rebate receipt](https://receiptedit.com/templates/sales/rebate-receipt-generator) — Rebate receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Receipt Slip Generator](https://receiptedit.com/templates/sales/receipt-slip-generator) — Receipt Slip Generator template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Recipient Created Tax Invoice](https://receiptedit.com/templates/sales/recipient-created-tax-invoice) — Recipient Created Tax Invoice template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Refund](https://receiptedit.com/templates/sales/refund) — Refund template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Sales](https://receiptedit.com/templates/sales/sales) — Sales template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Sales Receipt (Canada)](https://receiptedit.com/templates/sales/sales-receipt-canada) — Sales Receipt (Canada) template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Savers](https://receiptedit.com/templates/sales/savers) — Savers template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Scrap Metal](https://receiptedit.com/templates/sales/scrap-metal) — Scrap Metal template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Security Deposit](https://receiptedit.com/templates/sales/security-deposit) — Security Deposit template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Self Billing Invoice](https://receiptedit.com/templates/sales/self-billing-invoice) — Self Billing Invoice template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Shop](https://receiptedit.com/templates/sales/shop) — Shop template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Shopping](https://receiptedit.com/templates/sales/shopping) — Shopping template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Shopping Receipt (Australia)](https://receiptedit.com/templates/sales/shopping-receipt-australia) — Shopping Receipt (Australia) template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Shopping Receipt (Canada)](https://receiptedit.com/templates/sales/shopping-receipt-canada) — Shopping Receipt (Canada) template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Signature](https://receiptedit.com/templates/sales/signature) — Signature template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Silent Auction](https://receiptedit.com/templates/sales/silent-auction) — Silent Auction template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Sold As Seen](https://receiptedit.com/templates/sales/sold-as-seen) — Sold As Seen template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Spanish receipt](https://receiptedit.com/templates/sales/spanish-receipt-generator) — Spanish receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Sponsorship](https://receiptedit.com/templates/sales/sponsorship) — Sponsorship template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Stock Donation](https://receiptedit.com/templates/sales/stock-donation) — Stock Donation template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Tax](https://receiptedit.com/templates/sales/tax) — Tax template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Tax Receipt (Australia)](https://receiptedit.com/templates/sales/tax-receipt-australia) — Tax Receipt (Australia) template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Tax Receipt (Canada)](https://receiptedit.com/templates/sales/tax-receipt-canada) — Tax Receipt (Canada) template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Till](https://receiptedit.com/templates/sales/till) — Till template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Trust Account](https://receiptedit.com/templates/sales/trust-account) — Trust Account template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Uniform Issue](https://receiptedit.com/templates/sales/uniform-issue) — Uniform Issue template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [VAT](https://receiptedit.com/templates/sales/vat) — VAT template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Vehicle Donation](https://receiptedit.com/templates/sales/vehicle-donation) — Vehicle Donation template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Vendor receipt](https://receiptedit.com/templates/sales/vendor-receipt-generator) — Vendor receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Vinted receipt](https://receiptedit.com/templates/sales/vinted-receipt-generator) — Vinted receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.
+- [Vistaprint receipt](https://receiptedit.com/templates/sales/vistaprint-receipt-generator) — Vistaprint receipt template for a general sale or tax record. Include the seller, the date, what was paid for, and the total.

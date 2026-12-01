@@ -60,4 +60,6 @@ Keep receipts for as long as your tax authority and your own accountants expect 
 
 If a stranger could pick the document up a year from now and understand the transaction, you have included enough.
 
+A full, category-by-category directory of every current Receipt Edit template is also on this site: the [Receipt Edit template directory](/templates/).
+
 — the team at Receipt Edit

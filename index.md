@@ -63,3 +63,10 @@ If a stranger could pick the document up a year from now and understand the tran
 A full, category-by-category directory of every current Receipt Edit template is also on this site: the [Receipt Edit template directory](/templates/).
 
 — the team at Receipt Edit
+
+## Guides
+
+- [US State Sales Tax Rates 2026](/guides/us-state-sales-tax-rates-2026/)
+- - [What a Valid Receipt Must Show: Rules by Country](/guides/valid-receipt-rules-by-country/)
+  - - [IRS Receipt Requirements Cheat Sheet](/guides/irs-receipt-requirements-cheat-sheet/)
+    - 

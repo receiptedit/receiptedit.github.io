@@ -1,6 +1,6 @@
 # Receipt Edit Guides — index
 
-Short, practical guides and checklists from Receipt Edit, published 3 December 2026 (batches 1, 2, 3, 4, 5, and 6). Each guide is an original 400–900 word article with a handful of links to the most relevant [receiptedit.com](https://receiptedit.com/templates) template or sales-tax pages.
+Short, practical guides and checklists from Receipt Edit, published 3 December 2026 (batches 1, 2, 3, 4, 5, 6, and 7). Each guide is an original 400–900 word article with a handful of links to the most relevant [receiptedit.com](https://receiptedit.com/templates) template or sales-tax pages.
 
 These are general information only, not legal or tax advice. Questions: hello@receiptedit.com.
 
@@ -239,6 +239,47 @@ These are general information only, not legal or tax advice. Questions: hello@re
 - [How to write a manufactured-home sale receipt](https://docs.google.com/document/d/1LPM_WYjW8u3BCyiV-3oS0o91ao5INTPtW4NSs6vI8qc/edit?usp=sharing)
 - [How to write a driving-school or exam-fee receipt](https://docs.google.com/document/d/19ZiRNvXp2X9909lxbJ2BN8cYTjt6rLNrBZra6SXt4rY/edit?usp=sharing)
 
+- [How to write an Indian GST tax invoice](https://docs.google.com/document/d/1VQx8A76R1ZVQCrN0gn27etojVGjmfWYTEZzVvRANEqs/edit?usp=sharing)
+- [How to write a GST receipt in New Zealand](https://docs.google.com/document/d/1GokbHyvmVarvGmwXMz9kcKcXNenFLAaSlrCjFZvCphM/edit?usp=sharing)
+- [How to write a VAT invoice or receipt](https://docs.google.com/document/d/1ZdFr9I5hjI7jeaXDIEji9QyOsWA86QGedn5huosFLE0/edit?usp=sharing)
+- [How to write a Canadian sales or shopping receipt](https://docs.google.com/document/d/1mpM4vXYJl5FMRAWoWJuqqhD-DGU968nl-Htu9J0PAXM/edit?usp=sharing)
+- [How to write a Philippines official receipt](https://docs.google.com/document/d/1K0RjBTl6p9jukxgbInV3LcYQME2AafLcdUJkg1En8_E/edit?usp=sharing)
+- [How to write an Indian money or payment receipt](https://docs.google.com/document/d/12qBRXZYxDU_8WZk1NF-v-YEZtf05EHYfd8k-_cgIcE0/edit?usp=sharing)
+- [How to write an Indian salary receipt](https://docs.google.com/document/d/1gL2fxxUknrgC8rwRo8RG5jKryZ8z3KtPjOHyieBH5i4/edit?usp=sharing)
+- [How to write a CIS invoice in the UK](https://docs.google.com/document/d/1eYPhslpxViUthEfnQanpDHcRDEuz2-FeGQf863kZS6w/edit?usp=sharing)
+- [How to write an 80G or temple donation receipt](https://docs.google.com/document/d/11NIhRe_xv05bYPF4k-ul73pjzCgmL9_5re9GNkDFM-o/edit?usp=sharing)
+- [How to write a Gift Aid donation receipt in the UK](https://docs.google.com/document/d/1yRKp_X3XHtQKq7oo7XdUDHMhP-k4pxCeeUrhK7iPkpg/edit?usp=sharing)
+- [How to write an official Canadian donation receipt](https://docs.google.com/document/d/1JhYi3NItIH0CZ1NeM3F9scMxYID_eDG72Ju_u4NnGSI/edit?usp=sharing)
+- [How to write an Australian donation receipt](https://docs.google.com/document/d/1IgLA-S8xDZCWOJ8YBLHNjuCC4Os2-sgdq0GJD6GatKI/edit?usp=sharing)
+- [How to write an RRSP or FHSA contribution receipt](https://docs.google.com/document/d/1NM20PRHfykhvOLTUkD2jW1L2SW5DTGFiFK__izPLu5w/edit?usp=sharing)
+- [How to write an e-transfer or Canadian card receipt](https://docs.google.com/document/d/1LGFocpG4lbqtJ3eqUzSNwhKTflGkCOP65GKQ3ZgdhRI/edit?usp=sharing)
+- [How to write an EFTPOS or PDQ card-terminal receipt](https://docs.google.com/document/d/1uCs5rIg3ZHP3Odk4iK7cLyut5zHbi8hFWZtfFkV8ZyU/edit?usp=sharing)
+- [How to write an Australian payment or bank-transfer receipt](https://docs.google.com/document/d/1PTPivRaNHo32HmfBHx4rh5EP_5QzzgV5cqhEa-OyWNo/edit?usp=sharing)
+- [How to write a cryptocurrency payment record](https://docs.google.com/document/d/1rIF96exXeJyWSnw2Nm10OaVVz9qrH2K3ODOm7lPCjdY/edit?usp=sharing)
+- [How to write a car dealership deposit receipt](https://docs.google.com/document/d/1bs300L751NC3lVh4qSQEzeiAtyGD6xpS8FTkbfWISCs/edit?usp=sharing)
+- [How to write an Australian vehicle or boat sale receipt](https://docs.google.com/document/d/1lL9Du9PbynAFuk0vViDQQq6qF3vzzyzg_ydoEgsm5E0/edit?usp=sharing)
+- [How to write a Canadian car sale receipt](https://docs.google.com/document/d/1VySXm0Bt-0nePXIr2qaNzNt3HJpoxYHmdAUjxbogdQw/edit?usp=sharing)
+- [How to write a UK car sale receipt](https://docs.google.com/document/d/1k81Drp6oTTdGrTRuPVQC42N7lFUe-ISTZAFitNyTrHU/edit?usp=sharing)
+- [How to write a firearm bill of sale](https://docs.google.com/document/d/1zalEa9GcT_3hi2noaiEBoAnQ4EGITm8ZkhBDnYo93HM/edit?usp=sharing)
+- [How to write a puppy sale receipt](https://docs.google.com/document/d/1o1T0-KVXO12vM3Ht7eHf2zZYGPg5gQnD0pLXVAM8l-k/edit?usp=sharing)
+- [How to write an electric scooter sale receipt](https://docs.google.com/document/d/1ixtGXoCnDxqO4mBEXs8n1qIi8j2EdEWuKgzz63r-3mc/edit?usp=sharing)
+- [How to write a sneaker sale receipt](https://docs.google.com/document/d/1dQNLSwVP0rj5rJ9w1h62ZmWrlo4Qr6sboXfA1F3dWLw/edit?usp=sharing)
+- [How to write a convenience store receipt](https://docs.google.com/document/d/1KgRjbzvM9bwZTB8wLmHBiaV7bYRY0xuOqhx6mxt6KuE/edit?usp=sharing)
+- [How to write a liquor store receipt](https://docs.google.com/document/d/1PF8rfBnjOgFsYM3y8FbBHlMYq8xwlX1yCWb2dRA9JZs/edit?usp=sharing)
+- [How to write an office supplies receipt](https://docs.google.com/document/d/1g8UgE5arIXFjoRPN-JPGtyLvcC9zdwlYW-WzdNIMujw/edit?usp=sharing)
+- [How to write a television purchase or warranty-intake receipt](https://docs.google.com/document/d/1Dcpm7WnbyxbgjbEApmiF-4AASqHOrORD85KSCvDEb74/edit?usp=sharing)
+- [How to write an Indian grocery or Korean supermarket receipt](https://docs.google.com/document/d/1Zk50DmtTcVpyJEpp3oyLCBNdvG2gKFYTL1OuujKQuQM/edit?usp=sharing)
+- [How to write an Indian restaurant bill](https://docs.google.com/document/d/1hRoamVz4yRq4EqEbjjp_SQq3ldLdjSbjdIMW3oL7NyA/edit?usp=sharing)
+- [How to write a dispensary receipt](https://docs.google.com/document/d/1hMeU0KHeBfBeCvrOWKtKeY0ImZ_WaQ4Wf7alZUkpQzk/edit?usp=sharing)
+- [How to write a society-maintenance or India water-bill receipt](https://docs.google.com/document/d/1_EuPsslaM45dpjT0bN1rGZBp-FB1VUlAhZYd_131K34/edit?usp=sharing)
+- [How to write a rent receipt in India](https://docs.google.com/document/d/1tX5WPXOwpPVkZF46y9Opxvee5AOPDd_Gl8gYTO0kzSw/edit?usp=sharing)
+- [How to write a rent receipt in Hong Kong](https://docs.google.com/document/d/1QmH73Rx4qLpjJ2q-qTbYa6g0PGlsKL7RvaqMLEhmcn0/edit?usp=sharing)
+- [How to write a road-charge or toll-authority receipt](https://docs.google.com/document/d/10pG2hAPU3hlh1ScBrcZQIJVCPotsDXkAJamWpclOpqk/edit?usp=sharing)
+- [How to write a receipt in another language](https://docs.google.com/document/d/1pPkbKaYP-d68lL7DLxE0dnXu_SyUjLBlGPppxbIuCs0/edit?usp=sharing)
+- [How to write a tooth-fairy or pretend-play receipt](https://docs.google.com/document/d/1Tbrnuu2-mgPXkKt3G0hY4b_1zoJIwnf4BP5KMp1PWWE/edit?usp=sharing)
+- [How to complete a DTS lost-receipt declaration](https://docs.google.com/document/d/1rf_Y2Bl1qgX-HpTOpH7Wj--fa4N_64PZQq_h-85J60M/edit?usp=sharing)
+- [How to write a Canada customs invoice or delivery receipt](https://docs.google.com/document/d/1zF3z7PZ6px2DLaWyi7irtDTvqAcZMcsIlRfcZns3K8g/edit?usp=sharing)
+
 ## Spreadsheets
 
 - [Receipt Edit — U.S. state sales-tax rates](https://docs.google.com/spreadsheets/d/1IrTnBu5W3jTrbYyoNzqFbGwfDoGDTMBoC5YK3kVAtvA/edit?usp=sharing)
@@ -261,6 +302,10 @@ These are general information only, not legal or tax advice. Questions: hello@re
 - [Receipt Edit — Health, therapy, and medical-records checklist](https://docs.google.com/spreadsheets/d/1mPd5eajBx0vvD4CrybxOmOEHLUrtMTlfIcQGgSKGtAE/edit?usp=sharing)
 - [Receipt Edit — Property-maintenance and outdoor-trade checklist](https://docs.google.com/spreadsheets/d/1I4FFablOPqu8g9Mbv98te5xpZHyGHCdg-FqxGXjyavU/edit?usp=sharing)
 - [Receipt Edit — Professional, resale, and specialty-document checklist](https://docs.google.com/spreadsheets/d/1BkEZv9o37Gu1KvmRfTssO5C_XGfw7zBImH2hz0EU8XE/edit?usp=sharing)
+
+- [Receipt Edit — International tax, donation, and payroll receipt checklist](https://docs.google.com/spreadsheets/d/1XtS0redUaA7xhpAhwgxkjeMqT9_APmn1F5JXrbdE90w/edit?usp=sharing)
+- [Receipt Edit — Vehicle and specialty-sale receipt checklist](https://docs.google.com/spreadsheets/d/13T_Ygq-owfBWylnfgp9oBcKfS-xwBZcJtR4m6gfv5eY/edit?usp=sharing)
+- [Receipt Edit — Retail, travel, housing, and payment-record checklist](https://docs.google.com/spreadsheets/d/1sqLi3aar15IEwehb4WiYxTnUd19jNkrSf-MheSB-Ehk/edit?usp=sharing)
 
 ## Folder
 

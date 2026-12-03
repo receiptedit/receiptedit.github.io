@@ -10,6 +10,8 @@ These pages are a browseable library, not legal, tax, or accounting advice. Use 
 
 The Receipt Edit team also published a short checklist, [What a Valid Receipt Must Contain](https://receiptedit.github.io/), on this same GitHub Pages site.
 
+Browse the new [Receipt Edit guides](https://receiptedit.github.io/library/guides/) for step-by-step receipt explainers.
+
 ## Categories
 
 - [Automotive](automotive) — 87 pages. Live category: https://receiptedit.com/templates/automotive

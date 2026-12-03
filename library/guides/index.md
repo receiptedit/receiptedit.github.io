@@ -1,6 +1,6 @@
 # Receipt Edit Guides — index
 
-Short, practical guides and checklists from Receipt Edit, published 3 December 2026 (batches 1 and 2). Each guide is an original 400–900 word article with a handful of links to the most relevant [receiptedit.com](https://receiptedit.com/templates) template or sales-tax pages.
+Short, practical guides and checklists from Receipt Edit, published 3 December 2026 (batches 1, 2, and 3). Each guide is an original 400–900 word article with a handful of links to the most relevant [receiptedit.com](https://receiptedit.com/templates) template or sales-tax pages.
 
 These are general information only, not legal or tax advice. Questions: hello@receiptedit.com.
 
@@ -38,7 +38,6 @@ These are general information only, not legal or tax advice. Questions: hello@re
 - [Donation receipts for records](https://docs.google.com/document/d/1hyfdHpGtmoTLUwT2mW2VpX9bpm8-m0Jn17EamWquP0k/edit?usp=sharing)
 - [Vehicle sale receipt checklist](https://docs.google.com/document/d/1JeHtyJtSKjdGovdaQ0dvkI283KOh_vs6ee8kWo6YcnM/edit?usp=sharing)
 - [Security deposits and rent: how to document them](https://docs.google.com/document/d/1CCl8axGQgdTIkBTAiKOP6di6yGWjww639o_3ptgu52s/edit?usp=sharing)
-
 - [How to write a rent receipt in Ohio](https://docs.google.com/document/d/1Vd_s7XsapoBIqifOefDguuDsRKzLl0b6FQ4982c8FF8/edit?usp=sharing)
 - [How to write a rent receipt in North Carolina](https://docs.google.com/document/d/1GNuJp5zmXTYFm8iSJXy1mxRL9UokGZOK8VRyhuyqouQ/edit?usp=sharing)
 - [How to write a rent receipt in Arizona](https://docs.google.com/document/d/1QMx4-Zmaw4eN3ICOnhCt7QzCM1u-t1YNJ9JoaQI32zs/edit?usp=sharing)
@@ -79,6 +78,46 @@ These are general information only, not legal or tax advice. Questions: hello@re
 - [Salon, barber, and nail-salon receipts: what to include](https://docs.google.com/document/d/1nbex6WtOyzjPpSvl2y0JQU9H0pxxPodmggOQeqVz4Us/edit?usp=sharing)
 - [Software and subscription invoices: what to include](https://docs.google.com/document/d/1I2XKHgBbPs7RrS3dia8bdEznXdApTrnOw6_CuwrcaoY/edit?usp=sharing)
 - [Travel and luggage receipts: what to keep](https://docs.google.com/document/d/1iS9Lx3BdjSn7YNa89uVfMxb6IPDH-1vaWvV2KW5IZD4/edit?usp=sharing)
+- [How to write a rent receipt in Washington](https://docs.google.com/document/d/1Ph5-_QF5gOStG4OPadDVfoSFSFrT4VhpGvH-HIpYiAE/edit?usp=sharing)
+- [How to write a rent receipt in Pennsylvania](https://docs.google.com/document/d/1dcoKYBIKr7A64ITIRblxbljIbqIk40kl8pcgAUm74r8/edit?usp=sharing)
+- [How to write a rent receipt in Indiana](https://docs.google.com/document/d/101WPGvBDcJXMIIT3WynyQNsKc3noUqFzpJEgdqWLk0c/edit?usp=sharing)
+- [How to write a rent receipt in Missouri](https://docs.google.com/document/d/17vcqYXQCJtC93J9COl-NRZ9o77dPNCB67hkk7qlv2GM/edit?usp=sharing)
+- [How to write a rent receipt in Wisconsin](https://docs.google.com/document/d/1IHbAwUKc1_B0aZ8kuM5MPPnqGmET16CbAukDQdvuRJY/edit?usp=sharing)
+- [How to write a rent receipt in Minnesota](https://docs.google.com/document/d/1tDbzgSyrFYg4tXXNBoBI5Q5jo2b5IIToYWFy3erxjXA/edit?usp=sharing)
+- [How to write a rent receipt in South Carolina](https://docs.google.com/document/d/1we6vtSF5zQwGoWBsJ1PDtH99CBdY4uFap6Pmg5TcdMw/edit?usp=sharing)
+- [How to write a rent receipt in Alabama](https://docs.google.com/document/d/1QkmbpKrieWW4WfmGmBMoiwURrhdILrDtTYH3yY64Dmc/edit?usp=sharing)
+- [How to write a rent receipt in Louisiana](https://docs.google.com/document/d/1uKkf1DRxIo-wR15-1WODbDtf7rJ7ZqSN6pmdt66sleA/edit?usp=sharing)
+- [How to write a rent receipt in Kentucky](https://docs.google.com/document/d/1CbKYV2juq1EWn-PGJKDhTWE5JT5_ipsnH-coOdkn8xU/edit?usp=sharing)
+- [How to write a rent receipt in Oklahoma](https://docs.google.com/document/d/1RmSNm-dtPhPCJOuJjoMvjYs6egS6iA8XNrwNCMMtXkg/edit?usp=sharing)
+- [How to write a rent receipt in Connecticut](https://docs.google.com/document/d/1kDzoVzIKCaQtbdHoqXlWLE89TC4qpDfF3qGGp8ThOlc/edit?usp=sharing)
+- [Sales tax on a Georgia receipt](https://docs.google.com/document/d/1CwIEK7nMHpvL3YFiBkz1beJ8qjuuw5c3Xn4gb8xG8-I/edit?usp=sharing)
+- [Sales tax on a Michigan receipt](https://docs.google.com/document/d/1jaIScRu9_V_T0ReP273fWMgJqOYbhlbu6dzdvtxHMpw/edit?usp=sharing)
+- [Sales tax on a Virginia receipt](https://docs.google.com/document/d/1L1NjgBX_mlkQTvm8TrixuhxHAtZExS7Oi8wluh8d3Gc/edit?usp=sharing)
+- [Sales tax on a Massachusetts receipt](https://docs.google.com/document/d/1d6SSFNcHNQyJA7a-GwqoThJPsgP8kqUGt5Zm4-4YQEw/edit?usp=sharing)
+- [Sales tax on a Maryland receipt](https://docs.google.com/document/d/1VI41XQNdOxpAGqwW36YYjMc-4BpXcyeNqWfhzDFWlYw/edit?usp=sharing)
+- [Sales tax on an Indiana receipt](https://docs.google.com/document/d/1su7WPWXN8NJk_KVUBCDBxRYjkCPzzer28KFWHRKbIp8/edit?usp=sharing)
+- [Sales tax on a Wisconsin receipt](https://docs.google.com/document/d/1N-gKFQmEqTXpki2KYHBBWg0ynrlftnjKc5OOIhRXt3M/edit?usp=sharing)
+- [Sales tax on a Minnesota receipt](https://docs.google.com/document/d/1JRyOjx-AcvM1aWFPMmFXi3yJ7wPT0sRadpCNWvYPDb0/edit?usp=sharing)
+- [How to show Hawaii general excise tax on a receipt](https://docs.google.com/document/d/1GDIBgAKLMnOuqgwpVGWUN6OazzYpxGD6A6b6fi1uPIs/edit?usp=sharing)
+- [Sales tax on a Utah receipt](https://docs.google.com/document/d/1YBxqJY-t9hyKrf0nM0DkF3DZ8DuTWzDKPpK0lGqhhq0/edit?usp=sharing)
+- [Grocery and supermarket receipts: what to keep](https://docs.google.com/document/d/1tfRdJ_RShCBC75WysEk1cNm1nZBkeW_hHnuCaQvkolU/edit?usp=sharing)
+- [Electronics and computer purchase and repair receipts](https://docs.google.com/document/d/1RNeRdaAzbzM-4SuN4iPQKvRkhQmrto5EDKjrEZEqAJY/edit?usp=sharing)
+- [Home hardware, lumber, and paint receipts: what to keep](https://docs.google.com/document/d/1oo95WdmfgzngkZj81gjVagC006bPPcKM-gfUtquesyw/edit?usp=sharing)
+- [Furniture and appliance purchase receipts: what to keep](https://docs.google.com/document/d/1sJWPwJXpV2e75tH6pfxB6HZrbvd7leTaPnENtDUfAag/edit?usp=sharing)
+- [Bank transfer, wire, and remittance records: what to keep](https://docs.google.com/document/d/1KQzu4x091hDUctuXW7aBgGc4MU9cfH9Rvf76-z6zPhk/edit?usp=sharing)
+- [Money order, cash, and official payment records](https://docs.google.com/document/d/1KSzQIcEqDPPimcBH2EQbTuXXiBiV_SgcvzQ3q9KD0XU/edit?usp=sharing)
+- [Mortgage and loan repayment records: what to keep](https://docs.google.com/document/d/1lelqc17xkZJdaTfgSN4YjOVkBUeeyBeuSNoo7_9vK3o/edit?usp=sharing)
+- [Wedding and event vendor invoices: what to include](https://docs.google.com/document/d/1_2uN4Jm1-7M6VvRBllkb9kx304ggGAggQ8psKFVF7cw/edit?usp=sharing)
+- [Clothing, tailoring, and shoe receipts: what to keep](https://docs.google.com/document/d/1LgbVSBKdywSksVjKqBXKAnnyzAZpxE0pfnpjRKwIkHE/edit?usp=sharing)
+- [Jewelry purchase and appraisal records: what to keep](https://docs.google.com/document/d/1KzrzkNtm15MrxyC1OuC15Cjdqh-E6IYvVfMQhYuCEXM/edit?usp=sharing)
+- [Coffee shop, bakery, and bar receipts: what to keep](https://docs.google.com/document/d/1RvzVMBmBxeeqmqlLMbEyMyTKKzDRjeDQmI0eyp6O654/edit?usp=sharing)
+- [Dental, doctor, and laboratory receipts: what to keep](https://docs.google.com/document/d/17A2Q1AvOwCsQP2_TLlDEEzcMjTz4x3WPliwOy7L2wxs/edit?usp=sharing)
+- [Gym, spa, and personal-training receipts: what to keep](https://docs.google.com/document/d/1rvCYqcOOc8jhJT7HROBTq4uHjSqWNuWYHsOG1-kACow/edit?usp=sharing)
+- [Flooring, drywall, and concrete invoices: what to include](https://docs.google.com/document/d/1fXfHf0PsDSfqfsUzS4q1ClqffSNhqTsSL9S1EPwuckI/edit?usp=sharing)
+- [Solar, siding, insulation, and pool-service invoices](https://docs.google.com/document/d/1j0rwwRJBiHufgupaQohd_kh1kXiv30shA6VkbDjGgtw/edit?usp=sharing)
+- [Home inspection, appraisal, and architect records](https://docs.google.com/document/d/1vw6rOQ9gckC8zrLrFvFvaML_DtKxn3hpCusOAoC-RJs/edit?usp=sharing)
+- [Car detailing, mobile car wash, and valet receipts](https://docs.google.com/document/d/1uOQrLPDosCnL-y-YJ8e8H_V36mf0S6oDwFjhXMi-No0/edit?usp=sharing)
+- [Boat, motorcycle, and trailer sale records](https://docs.google.com/document/d/1VFB0747M1ieGOw7qA2NOgy24jXh65Kuh-5lD4stbx8Q/edit?usp=sharing)
 
 ## Spreadsheets
 
@@ -90,6 +129,9 @@ These are general information only, not legal or tax advice. Questions: hello@re
 - [Receipt Edit — Home services job-receipt checklist](https://docs.google.com/spreadsheets/d/18lF_WPVja4S5qbjlLplhAiVXulGunLuEMaBuu1jybNo/edit?usp=sharing)
 - [Receipt Edit — Automotive, EV, and travel document checklist](https://docs.google.com/spreadsheets/d/1wpCZdMPXrQzS0jNlIkIjKLGfifPg9j95vXAscyHXbRQ/edit?usp=sharing)
 - [Receipt Edit — Professional, beauty, and subscription invoice checklist](https://docs.google.com/spreadsheets/d/185GhYScerYlJr1g9Sw2JtKkN78_yalCT9qFOsJUjwNo/edit?usp=sharing)
+- [Receipt Edit — Banking and official payment-record checklist](https://docs.google.com/spreadsheets/d/1W2PxmGPDZLj4hhpY5VX82lGasoHtPuw8vfH5gjbM8fs/edit?usp=sharing)
+- [Receipt Edit — Home improvement and specialty-trade invoice checklist](https://docs.google.com/spreadsheets/d/1GVEVhzz9x7YWVSYrmYWoJx-pXNzMbp_4WTnWu1Vxj68/edit?usp=sharing)
+- [Receipt Edit — Retail, grocery, and personal-purchase receipt checklist](https://docs.google.com/spreadsheets/d/16SQb4UJR4xaTtsH_-coQI48YfZlXZnScOsvB8IryIms/edit?usp=sharing)
 
 ## Folder
 

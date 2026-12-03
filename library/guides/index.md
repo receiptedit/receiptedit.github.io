@@ -1,6 +1,6 @@
 # Receipt Edit Guides — index
 
-Short, practical guides and checklists from Receipt Edit, published 3 December 2026 (batches 1, 2, 3, and 4). Each guide is an original 400–900 word article with a handful of links to the most relevant [receiptedit.com](https://receiptedit.com/templates) template or sales-tax pages.
+Short, practical guides and checklists from Receipt Edit, published 3 December 2026 (batches 1, 2, 3, 4, and 5). Each guide is an original 400–900 word article with a handful of links to the most relevant [receiptedit.com](https://receiptedit.com/templates) template or sales-tax pages.
 
 These are general information only, not legal or tax advice. Questions: hello@receiptedit.com.
 
@@ -158,6 +158,46 @@ These are general information only, not legal or tax advice. Questions: hello@re
 - [How to write a camp, activity, or dependent-care receipt](https://docs.google.com/document/d/1P4V7opDzQFv4CLRBNhVosc6fyfpL47FeN3lzwj4gKf8/edit?usp=sharing)
 - [How to write an eye exam, eyeglasses, or contact-lens receipt](https://docs.google.com/document/d/1FO-P_2IXprAjUZyFm3711ix_MqG4FC5fzEGRrTJxldw/edit?usp=sharing)
 - [How to write an airport or car-parking receipt](https://docs.google.com/document/d/1PeJMc5vVydaK88gcVL9vKjV_xT4CKr0e8cFcxXxYFi8/edit?usp=sharing)
+- [How to write a rent receipt in Rhode Island](https://docs.google.com/document/d/1EXYm3tDPyxyOD_WCp_ILeUr6ooroJzw5ICLtq4EpcQU/edit?usp=sharing)
+- [How to write a rent receipt in Vermont](https://docs.google.com/document/d/1GfE83BRx9PhO67GHacVg2KGatoZ2LhFQlGQ8O_RQOtk/edit?usp=sharing)
+- [How to write a rent receipt in New Hampshire](https://docs.google.com/document/d/1asv3oDVCEvU99njN7O4b7zvDgmjxgnMxMHjhLH-mLcA/edit?usp=sharing)
+- [How to write a rent receipt in Delaware](https://docs.google.com/document/d/15amGlhpCFTSxG1xepFiXLKk3yysG9zp771q4QaJkPxE/edit?usp=sharing)
+- [How to write a rent receipt in Montana](https://docs.google.com/document/d/1Z-VuaP1Ru3qvShIBQSdIEQy2eB4n-cQoL6NbCPAJj5k/edit?usp=sharing)
+- [How to write a rent receipt in Alaska](https://docs.google.com/document/d/1iXhVLewwx6R7VZW4sfGMtXeoYAwD0maNy_ZcoLCKzP0/edit?usp=sharing)
+- [How to write a rent receipt in North Dakota](https://docs.google.com/document/d/1397sMQZeYerK_UtISFE_X1EAjgDAl7sbMO0b3WrGijc/edit?usp=sharing)
+- [How to write a rent receipt in South Dakota](https://docs.google.com/document/d/1jkS31BoUdKHk_AoxONz1JBSgKWlZJlYrffT6ZKpBYq4/edit?usp=sharing)
+- [How to write a rent receipt in Wyoming](https://docs.google.com/document/d/1nshPMnkh0tBnt54ViWWXLeA1c1hjeiGF7zHbziYWzJA/edit?usp=sharing)
+- [Sales tax on a Louisiana receipt](https://docs.google.com/document/d/1D2eD4QYce2G5Z-49ZNPtvuV7Wmr-JDVP3D5BohgC0NQ/edit?usp=sharing)
+- [Sales tax on a Kentucky receipt](https://docs.google.com/document/d/1gGmGoiwSMD8xZEeiYX3O-tEZlY5dzWu5ZVmNaC4sP74/edit?usp=sharing)
+- [Sales tax on an Oklahoma receipt](https://docs.google.com/document/d/1_-qehKlOPWMd5kaDiRFqNZf7SRBoEfQyMi9Y0j7KITA/edit?usp=sharing)
+- [Sales tax on a Connecticut receipt](https://docs.google.com/document/d/1_KDSfDEUF8riPezQhQohqwKMIy1WfNY1q2GNRyMJAJY/edit?usp=sharing)
+- [Sales tax on a Missouri receipt](https://docs.google.com/document/d/1T1rJzElWRy-O_AIp1MfTRV0H-9wlJVuBldwFfNWnWGw/edit?usp=sharing)
+- [Sales tax on a West Virginia receipt](https://docs.google.com/document/d/1tJi0bjmvizFtnzPkLG7vCpSCdkDuInnMh8w5yVTTTH0/edit?usp=sharing)
+- [Sales tax on a Rhode Island receipt](https://docs.google.com/document/d/1orYdW2UxxQlrN1FtJ1RLPIGAKuRKhptXwrhRst891L8/edit?usp=sharing)
+- [Sales tax on a Vermont receipt](https://docs.google.com/document/d/15hvwM27vmJlg0Tl8S4pm2cREjobBVyOHIjnWcBAjV2U/edit?usp=sharing)
+- [Sales tax on a North Dakota receipt](https://docs.google.com/document/d/1qxfzAuRTw2RtG_cHxdM3S8YVjw5TXcWHHDgn3Gf7FCE/edit?usp=sharing)
+- [Sales tax on a South Dakota receipt](https://docs.google.com/document/d/1KgUI7K3TBHtapfVKfxtD5einLOUPu7iP7DZ4QyJFhIg/edit?usp=sharing)
+- [Sales tax on a Wyoming receipt](https://docs.google.com/document/d/11kp7I89Rm7G1EzTKTO6VtZNv-4eatJwb_r0tHnnMmC0/edit?usp=sharing)
+- [How to write a tattoo or makeup-artist receipt](https://docs.google.com/document/d/1z59I3AS886OOgBxSgOFpKldRw4Y7f1Q9-cH16EzI738/edit?usp=sharing)
+- [How to write a party-rental, event-planning, or venue receipt](https://docs.google.com/document/d/1eC1Y7u62f1yonVolV3FDYWHc9VlX3ElAgJx4ocoxoVw/edit?usp=sharing)
+- [How to write an actor, musician, speaker, or influencer invoice](https://docs.google.com/document/d/1MdNhchKQ82uZp-Pwzhe-o9mUvmX9609420KHuD5lTY4/edit?usp=sharing)
+- [How to write a screen-printing, album, or merch-sale receipt](https://docs.google.com/document/d/1lfnqsfZssal5x9lCdj5AgNYXtEZWZLCtnFE_CDBpkxg/edit?usp=sharing)
+- [How to write a personal-chef, bartending, or specialty-restaurant receipt](https://docs.google.com/document/d/19dyKmiK3QfZRjE0DYkZ4wuHKwvoSg1bwmW8S4b-ow8A/edit?usp=sharing)
+- [How to write a room-service or hotel-reservation receipt](https://docs.google.com/document/d/1T8L7h-2yFnMGKfn2o2QxvPJ_NhgZOiVDFm5q6Z-M6_Y/edit?usp=sharing)
+- [How to write a bus, train, or flight-ticket receipt](https://docs.google.com/document/d/1tK5FMr0vgsw_kRIHAhIycAIVfXP7fq0sso3gazdkbgo/edit?usp=sharing)
+- [How to write a luggage, checked-bag, or inflight-purchase receipt](https://docs.google.com/document/d/1w4E7ZStGJ13n3Hr29fsxQLuAElA6fXxIkaax2Uc1tyA/edit?usp=sharing)
+- [How to write an aircraft or art-sale receipt](https://docs.google.com/document/d/17C10HEvBv7-X8J8t_YOP8SDcRA56Ej1CA5Um4ZJZAvk/edit?usp=sharing)
+- [How to write a silent-auction, sponsorship, or stock-donation receipt](https://docs.google.com/document/d/16XDQBmZQLLX2TWeGKrFGHg5pKXvpqOtZ1sKtwfRR7ms/edit?usp=sharing)
+- [How to write an acupuncture or physiotherapy receipt](https://docs.google.com/document/d/1BmrUQLv_SdbW_5HO8kYrvkXcAZSTJakqznW9S9HvZ7w/edit?usp=sharing)
+- [How to write a caregiver, doula, or hospital-stay receipt](https://docs.google.com/document/d/1nvuKj1NPef0yuSXX3xEAl9hVFLKEYWZx50c1RP5WK1A/edit?usp=sharing)
+- [How to write a golf-cart, caravan, or off-highway-vehicle sale receipt](https://docs.google.com/document/d/1EQ5uAI8h-iCiBq68VxJ4werQ6M3hS45pyLdFP9qc5W8/edit?usp=sharing)
+- [How to write a transmission, small-engine, or junkyard receipt](https://docs.google.com/document/d/1L-9lsMgNksnNhrnvhUrWCVKO3Y8phbpRc0gRPoc9LJA/edit?usp=sharing)
+- [How to write a military hand receipt or a lorry or railway receipt](https://docs.google.com/document/d/1yYyNoqJvKRCCchGI50py2LPTGiyhG0UaMcSh91n4ghA/edit?usp=sharing)
+- [How to write a Zelle, child-support, or trade-trust payment record](https://docs.google.com/document/d/1q6XXbXn6ck_otyPBhmv5JLm2yizjBYDgXkk_iqtklHY/edit?usp=sharing)
+- [How to write a pizza, ice-cream, or kiosk receipt](https://docs.google.com/document/d/11hDyZhuqBMOxP7udTNKz6ViFY1qGV3HKwIozTVXxH3U/edit?usp=sharing)
+- [How to write a driver or household-employee pay receipt](https://docs.google.com/document/d/1huTY8-7tD00cFjOjRFbx6v402HpfKbhMpw7i1HicNWo/edit?usp=sharing)
+- [How to write an estate-distribution, trust, or bail-premium receipt](https://docs.google.com/document/d/1eB7Qon5mkXzzxHaO1MIFBsagVz_uuz2O_vdk-9jU27w/edit?usp=sharing)
+- [How to write a fuel, gas, or petrol receipt](https://docs.google.com/document/d/1SpwZiVMpV5xntrMjSJR5lBs1TxXb9CGbr_AlAH0NnL8/edit?usp=sharing)
 
 ## Spreadsheets
 
@@ -175,6 +215,9 @@ These are general information only, not legal or tax advice. Questions: hello@re
 - [Receipt Edit — Construction, site-work, and restoration invoice checklist](https://docs.google.com/spreadsheets/d/1tMrCijPV3KUDbVVXzOkz143ayFrx0_P2g28sTaQNHcY/edit?usp=sharing)
 - [Receipt Edit — Education, activity, and dependent-care receipt checklist](https://docs.google.com/spreadsheets/d/1zmC3YcgL8QXwrhSOMGmqjg6ctPkiGk7bdGTanIap0Lk/edit?usp=sharing)
 - [Receipt Edit — Shipping, postage, and trade-document checklist](https://docs.google.com/spreadsheets/d/1jUrg2K8Ml5JoBcftjNgGoL9m7a36I_uH95AkACDKvcw/edit?usp=sharing)
+- [Receipt Edit — Events, performance, and party-rental receipt checklist](https://docs.google.com/spreadsheets/d/18QBH0jzF8-bMiXJ0FCVJaPn6ggijOExh_1C9z431caM/edit?usp=sharing)
+- [Receipt Edit — Travel-ticket, luggage, and airline-extra receipt checklist](https://docs.google.com/spreadsheets/d/1fE7tfLiOYBt2yrv_NVdp7TLAFOAA5HUC_8Qecy08xj0/edit?usp=sharing)
+- [Receipt Edit — Care, fundraising, and specialty-document checklist](https://docs.google.com/spreadsheets/d/1wYEEXqOgciTn1LrEJ17vYAKhxCw_4oIuUYwZmlDu0Xg/edit?usp=sharing)
 
 ## Folder
 

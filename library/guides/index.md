@@ -1,6 +1,6 @@
 # Receipt Edit Guides — index
 
-Short, practical guides and checklists from Receipt Edit, published 3 December 2026 (batches 1, 2, 3, 4, and 5). Each guide is an original 400–900 word article with a handful of links to the most relevant [receiptedit.com](https://receiptedit.com/templates) template or sales-tax pages.
+Short, practical guides and checklists from Receipt Edit, published 3 December 2026 (batches 1, 2, 3, 4, 5, and 6). Each guide is an original 400–900 word article with a handful of links to the most relevant [receiptedit.com](https://receiptedit.com/templates) template or sales-tax pages.
 
 These are general information only, not legal or tax advice. Questions: hello@receiptedit.com.
 
@@ -198,6 +198,46 @@ These are general information only, not legal or tax advice. Questions: hello@re
 - [How to write a driver or household-employee pay receipt](https://docs.google.com/document/d/1huTY8-7tD00cFjOjRFbx6v402HpfKbhMpw7i1HicNWo/edit?usp=sharing)
 - [How to write an estate-distribution, trust, or bail-premium receipt](https://docs.google.com/document/d/1eB7Qon5mkXzzxHaO1MIFBsagVz_uuz2O_vdk-9jU27w/edit?usp=sharing)
 - [How to write a fuel, gas, or petrol receipt](https://docs.google.com/document/d/1SpwZiVMpV5xntrMjSJR5lBs1TxXb9CGbr_AlAH0NnL8/edit?usp=sharing)
+- [How to write a chiropractor receipt](https://docs.google.com/document/d/11Taabv-ImHV2j9h7ZIcSOr9NClHE91EjCqiwBLoumqY/edit?usp=sharing)
+- [How to write a massage therapy receipt](https://docs.google.com/document/d/1XwYiE69wN27UgfUUWN_KXbkrKe1-KDYxx0G7A_wk738/edit?usp=sharing)
+- [How to write a mental health or counseling receipt](https://docs.google.com/document/d/17XwBsR_7kuxF6Aeyagjp7jjSkx3waHIw_27G6nftWts/edit?usp=sharing)
+- [How to write an ambulance or medical-transport receipt](https://docs.google.com/document/d/1VmOQBuTegjsKvK7zrVDg28bsSl5Q6AlGAm4a7qxw9SY/edit?usp=sharing)
+- [How to write an urgent care receipt](https://docs.google.com/document/d/1FfQ3F_jtW6YxIMeESIsqIQ7Kwh07f1bCKKpX62fuaWA/edit?usp=sharing)
+- [How to write a medical records invoice](https://docs.google.com/document/d/18VYP0UcPsmQTG6-Cm1hjJ1RXazKlB_i7R7-5Vw1rQfc/edit?usp=sharing)
+- [How to write a preventive health or wellness-exam receipt](https://docs.google.com/document/d/1I9eaqJZeJja3LCcBZu7bOLrclTcYaMUGiyG-o-iRuVg/edit?usp=sharing)
+- [How to write an orthodontic receipt](https://docs.google.com/document/d/1oaSh7kr50sEiJYKfCso5XBVdcmDeenNSTAocjYCKU4w/edit?usp=sharing)
+- [How to write a CPR or first-aid class receipt](https://docs.google.com/document/d/1I0W7zSHMXQ88ZfDG4WqXWFadmyB2O2zee_XBNDdPFBU/edit?usp=sharing)
+- [How to write a chimney sweep receipt](https://docs.google.com/document/d/1gog6h6jc8eXuvLn118X6rPg0ZbXfhuyZcZkmVAqXvHI/edit?usp=sharing)
+- [How to write a fence installation or repair receipt](https://docs.google.com/document/d/1_wq2EDCWhXHAtTTOp7Bo5RALQ3GDkxEadGS0x_IZfeo/edit?usp=sharing)
+- [How to write a garage door repair receipt](https://docs.google.com/document/d/10gW0imVYSUguDO6gn-jwE9yT0nOzv7fl-pPIGJbHDPs/edit?usp=sharing)
+- [How to write a gutter or window-cleaning receipt](https://docs.google.com/document/d/1qFxRdSusDDeyOj9Snq8XjA_KQvvNY8Su0i-WjgSaw1w/edit?usp=sharing)
+- [How to write an irrigation or sprinkler receipt](https://docs.google.com/document/d/1pcopTHVjQup3UsC9J7i-omETY65DethV8HRpNl3frKs/edit?usp=sharing)
+- [How to write a pressure-washing or asphalt-sealcoating receipt](https://docs.google.com/document/d/19ADfiXnGg9ptKFl-3JwMfYyG_pl6eF6m-f-FH0pTDt8/edit?usp=sharing)
+- [How to write a septic or waste-disposal receipt](https://docs.google.com/document/d/1mXbwjKist8LSPrsVrGvf5l6GDdRqotfNOEadAcQZplY/edit?usp=sharing)
+- [How to write a snow-removal or tree-removal receipt](https://docs.google.com/document/d/15qHzfHLM3Bp6Mp1hh4tP0ywMiYZd4lhtDDE13bxRbAo/edit?usp=sharing)
+- [How to write a welding receipt](https://docs.google.com/document/d/1PghcAvmz_569bw-QN3XShvpXEQEyf_R_LAMq6dlJMF4/edit?usp=sharing)
+- [How to write a security-system installation receipt](https://docs.google.com/document/d/1nB8U7ZlX6C9U06fTvkF-lIHpa-rh5CncWJMQjxtlA7g/edit?usp=sharing)
+- [How to write a handyman receipt](https://docs.google.com/document/d/1wFARSX6egk8VEJjHcD4oqvPMhJuHmPIwjET4z_EqIMY/edit?usp=sharing)
+- [How to write an HOA assessment or property-management receipt](https://docs.google.com/document/d/1lsafg6aww1V0iABNFGQItjOQItrlYzMoeioge_yhdKU/edit?usp=sharing)
+- [How to write a pet-sitting or dog-boarding receipt](https://docs.google.com/document/d/1x9UatLORzBaeJN72Qc3m7zMyhQ0z2egCv_a6sFfUW-o/edit?usp=sharing)
+- [How to write a laundry, dry-cleaning, or upholstery receipt](https://docs.google.com/document/d/1u2N_HUlAIRb0micKkHaqOLat2DKrU1pwRRwLQf86IrM/edit?usp=sharing)
+- [How to write a junk-removal or mold-remediation receipt](https://docs.google.com/document/d/1S9-I-FwRIBZuZVtkMPmkYBsfNUx_Wc5Wx4S1zr4YNJc/edit?usp=sharing)
+- [How to write a boat-repair or boat-detailing receipt](https://docs.google.com/document/d/1-gqGw-0sd8DK1Ss68Md8kFHIFiAs8yC43rp4oIiYUJQ/edit?usp=sharing)
+- [How to write a window-tint receipt](https://docs.google.com/document/d/17OvNx1u-kSBUF_mhmJ-0OWPuLdPwc32LetNwG2kok-s/edit?usp=sharing)
+- [How to write a motorcycle repair receipt](https://docs.google.com/document/d/1Y2uWkWfWsen7MajV0OWUAJrwLEmQciD8zBwMY3rEDJU/edit?usp=sharing)
+- [How to write a truck-repair or truck-wash receipt](https://docs.google.com/document/d/1o7EspUWa3CzFuOBMDjzcPCKWsfqk9YsWY4q2EeRI51M/edit?usp=sharing)
+- [How to write an engineering services invoice](https://docs.google.com/document/d/12sRfsKakqzy-62sPTiHRB_G6hmVez0N6V-jaX4QkA0Q/edit?usp=sharing)
+- [How to write a recording-studio or voice-over invoice](https://docs.google.com/document/d/1idjyc0ZuvWnoJiDYlzJE-1jCwyf_f8oBcnEPB1PyJnU/edit?usp=sharing)
+- [How to write a translation invoice](https://docs.google.com/document/d/1YL91t2GCM1o3_YoHD9wJ-8Lb5nTlJhaOkr6svRI0W-4/edit?usp=sharing)
+- [How to write a coaching invoice](https://docs.google.com/document/d/16izDjLWH40dn5knz-Xa97YlTY2xnfNkWvWde7t6kKXE/edit?usp=sharing)
+- [How to write a mileage or per-diem receipt](https://docs.google.com/document/d/1lpNdy9P8MVwJaroSvUPIw_cM9pdb4M-DiMudKnvH9Ns/edit?usp=sharing)
+- [How to write an art-commission invoice](https://docs.google.com/document/d/1F96Ovb4n7zDLgfQiGC2axTKSgQu3MuXi3uNrwcQymDA/edit?usp=sharing)
+- [How to write a florist receipt](https://docs.google.com/document/d/1GGNwlaATfFo65frgvOmangn-hqsXoTFnsKjiCiNGpO4/edit?usp=sharing)
+- [How to write a consignment or layaway receipt](https://docs.google.com/document/d/1O_NnlVXLNAQ8vbsUr1fEfdvPU3Y8U6h-1yfVgm6lSKg/edit?usp=sharing)
+- [How to write a bicycle sale receipt](https://docs.google.com/document/d/1zuyPIT5S4bREdpSE4yt9C59L408JP8G7FKD5Y2V5LI0/edit?usp=sharing)
+- [How to write an insurance payment receipt](https://docs.google.com/document/d/1sQ04mULhs7fGHBFBXH34jQzuLZzczwXWL3k2NUfvQ5w/edit?usp=sharing)
+- [How to write a manufactured-home sale receipt](https://docs.google.com/document/d/1LPM_WYjW8u3BCyiV-3oS0o91ao5INTPtW4NSs6vI8qc/edit?usp=sharing)
+- [How to write a driving-school or exam-fee receipt](https://docs.google.com/document/d/19ZiRNvXp2X9909lxbJ2BN8cYTjt6rLNrBZra6SXt4rY/edit?usp=sharing)
 
 ## Spreadsheets
 
@@ -218,6 +258,9 @@ These are general information only, not legal or tax advice. Questions: hello@re
 - [Receipt Edit — Events, performance, and party-rental receipt checklist](https://docs.google.com/spreadsheets/d/18QBH0jzF8-bMiXJ0FCVJaPn6ggijOExh_1C9z431caM/edit?usp=sharing)
 - [Receipt Edit — Travel-ticket, luggage, and airline-extra receipt checklist](https://docs.google.com/spreadsheets/d/1fE7tfLiOYBt2yrv_NVdp7TLAFOAA5HUC_8Qecy08xj0/edit?usp=sharing)
 - [Receipt Edit — Care, fundraising, and specialty-document checklist](https://docs.google.com/spreadsheets/d/1wYEEXqOgciTn1LrEJ17vYAKhxCw_4oIuUYwZmlDu0Xg/edit?usp=sharing)
+- [Receipt Edit — Health, therapy, and medical-records checklist](https://docs.google.com/spreadsheets/d/1mPd5eajBx0vvD4CrybxOmOEHLUrtMTlfIcQGgSKGtAE/edit?usp=sharing)
+- [Receipt Edit — Property-maintenance and outdoor-trade checklist](https://docs.google.com/spreadsheets/d/1I4FFablOPqu8g9Mbv98te5xpZHyGHCdg-FqxGXjyavU/edit?usp=sharing)
+- [Receipt Edit — Professional, resale, and specialty-document checklist](https://docs.google.com/spreadsheets/d/1BkEZv9o37Gu1KvmRfTssO5C_XGfw7zBImH2hz0EU8XE/edit?usp=sharing)
 
 ## Folder
 
